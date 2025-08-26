@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jangan Nyontek! - SMAN 22 Bandung</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Jangan Nyontek!</h1>
+    <h2>SMAN 22 Bandung</h2>
+    <div id="game-area">
+      <canvas id="game-canvas" width="480" height="360"></canvas>
+      <div id="ui">
+        <button id="start-btn">Mulai</button>
+        <button id="leaderboard-btn">🏆 Leaderboard</button>
+        <span id="level-info"></span>
+        <span id="score-info"></span>
+      </div>
+    </div>
+    <footer>
+      <p>Game edukasi anti menyontek. Dibuat untuk SMAN 22 Bandung.</p>
+    </footer>
+  </div>
+
+  <!-- Modal Input Nama -->
+  <div id="name-modal" class="modal">
+    <div class="modal-content">
+      <h3>🎉 Skor Baru!</h3>
+      <p>Masukkan nama kamu:</p>
+      <input type="text" id="player-name" placeholder="Nama kamu..." maxlength="20">
+      <button id="save-score-btn">Simpan Skor</button>
+    </div>
+  </div>
+
+  <!-- Modal Leaderboard -->
+  <div id="leaderboard-modal" class="modal">
+    <div class="modal-content">
+      <h3>🏆 Leaderboard</h3>
+      <div id="leaderboard-list"></div>
+      <button id="close-leaderboard-btn">Tutup</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html> 
